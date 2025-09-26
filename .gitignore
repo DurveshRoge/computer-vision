@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.env
+
+# Database
+*.db
+
+# YOLO / model weights
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
